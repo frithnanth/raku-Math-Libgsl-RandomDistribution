@@ -1516,6 +1516,10 @@ $ zef install Math::Libgsl::RandomDistribution
 
 Fernando Santagata <nando.santagata@gmail.com>
 
+=head1 CREDITS
+
+Many to zjmarlow for helping support the MacOS.
+
 =head1 COPYRIGHT AND LICENSE
 
 Copyright 2020 Fernando Santagata
