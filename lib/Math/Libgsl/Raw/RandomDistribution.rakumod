@@ -5,17 +5,10 @@ unit module Math::Libgsl::Raw::RandomDistribution:ver<0.0.4>:auth<zef:FRITH>;
 use NativeCall;
 use Math::Libgsl::Raw::Matrix :ALL;
 use Math::Libgsl::Raw::Random :ALL;
+use Math::Libgsl::Constants;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out)
-    .out
-    .slurp(:close)
-    .split("\n")
-    .grep(/^ \s+ libgsl\.so\. \d+ /)
-    .sort
-    .head
-    .comb(/\S+/)
-    .head;
+  $DYLIB-LOC
 }
 
 class gsl_ran_discrete_t is repr('CStruct') is export {
