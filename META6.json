@@ -7,11 +7,11 @@
   ],
   "depends": [
     "NativeHelpers::Blob",
-    "Math::Libgsl::Constants",
-    "Math::Libgsl::Matrix",
-    "Math::Libgsl::Random",
-    "Math::Libgsl::BLAS",
-    "Math::Libgsl::LinearAlgebra"
+    "Math::Libgsl::Constants:ver<0.0.14+>",
+    "Math::Libgsl::Matrix:ver<0.6.4+>",
+    "Math::Libgsl::Random:ver<0.1.2+>",
+    "Math::Libgsl::BLAS:ver<0.0.7+>",
+    "Math::Libgsl::LinearAlgebra:ver<0.0.5+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Random Number Distributions",
   "license": "Artistic-2.0",
